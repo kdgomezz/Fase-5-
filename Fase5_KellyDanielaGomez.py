@@ -4,10 +4,10 @@
 #Código fuente: autoría propia
 
 menu = [
-    ["Hamburguesa", "Comida_rapida", 22000],
-    ["Pizza", "Comida_rapida", 28000],
+    ["Hamburguesa", "Comida_rapida", 30000],
+    ["Pizza", "Comida_rapida", 22000],
     ["Perro caliente", "Comida_rapida", 15000],
-    ["Ensalada", "Ensaladas", 18000],
+    ["Ensalada", "Ensaladas", 21500],
     ["Limonada", "Bebidas", 8000],
     ["Brownie", "Postres", 12000]
 ]
